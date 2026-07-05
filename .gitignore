@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# MLOps artifacts
+mlruns/
+mlflow.db
+.dvc/cache/
+*.pkl
+*.joblib
+*.onnx
+
+# Data — keep the folder, ignore large downloads (override per-file with git add -f)
+datasets/**/*.csv
+datasets/**/*.zip
+!datasets/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

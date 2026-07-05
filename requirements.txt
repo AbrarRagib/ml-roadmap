@@ -1,0 +1,57 @@
+# Core scientific stack — required for the src/ package and most chapters.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.13
+plotly>=5.18
+
+# Gradient boosting libraries (chapter 16)
+xgboost>=2.0
+lightgbm>=4.1
+catboost>=1.2
+
+# Model explainability (chapter 15)
+shap>=0.44
+
+# Deep learning (chapters 20-26) — install the one(s) you need
+tensorflow>=2.15 ; platform_system != "Darwin" or platform_machine != "arm64"
+torch>=2.1
+
+# NLP (chapters 23-25)
+nltk>=3.8
+spacy>=3.7
+transformers>=4.38
+
+# Computer vision (chapter 22)
+opencv-python>=4.9
+
+# Time series (chapter 18)
+statsmodels>=0.14
+prophet>=1.1
+
+# MLOps (chapter 27)
+mlflow>=2.11
+dvc>=3.48
+
+# Deployment (chapter 28)
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.32
+gradio>=4.20
+onnx>=1.15
+onnxruntime>=1.17
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29
+
+# Quality / testing tooling
+pytest>=7.4
+pytest-cov>=4.1
+ruff>=0.3
+black>=24.0
+mypy>=1.8
